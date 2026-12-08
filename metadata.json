@@ -1,0 +1,6 @@
+{
+  "name": "Maritime Team",
+  "description": "Venezuelan Nautical Cadets portal featuring mission, leadership org chart, nautical history, maritime courses, and aspirant admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
